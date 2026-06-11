@@ -9,9 +9,9 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="RFPComplianceChecker" />
   <Description DefaultValue="RFP compliance checker." />
-  <IconUrl DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/assets/icon-32.png" />
+  <IconUrl DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/assets/icon-32.png" />
   <HighResolutionIconUrl
-    DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/assets/icon-64.png" />
+    DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/assets/icon-64.png" />
   <SupportUrl DefaultValue="https://www.contoso.com/help" />
   <AppDomains>
     <AppDomain>https://www.contoso.com</AppDomain>
@@ -20,7 +20,7 @@
     <Host Name="Document" />
   </Hosts>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/taskpane.html" />
+    <SourceLocation DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/taskpane.html" />
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
   <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
@@ -68,19 +68,19 @@
     <Resources>
       <bt:Images>
         <bt:Image id="Icon.16x16"
-          DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/assets/icon-16.png" />
+          DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/assets/icon-16.png" />
         <bt:Image id="Icon.32x32"
-          DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/assets/icon-32.png" />
+          DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/assets/icon-32.png" />
         <bt:Image id="Icon.80x80"
-          DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/assets/icon-80.png" />
+          DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/assets/icon-80.png" />
       </bt:Images>
       <bt:Urls>
         <bt:Url id="GetStarted.LearnMoreUrl"
           DefaultValue="https://go.microsoft.com/fwlink/?LinkId=276812" />
         <bt:Url id="Commands.Url"
-          DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/commands.html" />
+          DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/commands.html" />
         <bt:Url id="Taskpane.Url"
-          DefaultValue="https://seesi.github.io/rfp-msword-add-in-react/taskpane.html" />
+          DefaultValue="https://accedeltd.github.io/rfp-compliance-checker-msword-addin-wwwroot/taskpane.html" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="Get started with your sample add-in!" />
